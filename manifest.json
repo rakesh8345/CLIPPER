@@ -1,8 +1,9 @@
 {
   "manifest_version": 3,
-  "name": "YouTube Ad Blocker",
-  "version": "1.0",
+  "name": "CLIPPER",
+  "version": "1.1.0",
   "description": "Blocks and skips YouTube ads",
+  "minimum_chrome_version": "101",
 
   "permissions": [
     "declarativeNetRequest"
@@ -30,7 +31,17 @@
     ]
   },
 
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+
   "action": {
-    "default_title": "YouTube Ad Blocker"
+    "default_title": "CLIPPER — YouTube Ad Blocker",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png"
+    }
   }
 }
