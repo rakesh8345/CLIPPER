@@ -4,8 +4,8 @@
     "priority": 1,
     "action": { "type": "block" },
     "condition": {
-      "urlFilter": "googleads",
-      "resourceTypes": ["script", "xmlhttprequest", "image"]
+      "requestDomains": ["googleadservices.com", "googlesyndication.com"],
+      "resourceTypes": ["script", "xmlhttprequest", "image", "media", "sub_frame", "other"]
     }
   },
   {
@@ -13,8 +13,8 @@
     "priority": 1,
     "action": { "type": "block" },
     "condition": {
-      "urlFilter": "doubleclick.net",
-      "resourceTypes": ["script", "xmlhttprequest", "image"]
+      "requestDomains": ["doubleclick.net"],
+      "resourceTypes": ["script", "xmlhttprequest", "image", "media", "sub_frame", "other"]
     }
   },
   {
@@ -22,7 +22,8 @@
     "priority": 1,
     "action": { "type": "block" },
     "condition": {
-      "urlFilter": "youtube.com/api/stats/ads",
+      "requestDomains": ["youtube.com"],
+      "urlFilter": "/api/stats/ads",
       "resourceTypes": ["xmlhttprequest"]
     }
   }
